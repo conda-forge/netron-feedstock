@@ -1,6 +1,6 @@
 context:
   name: netron
-  version: "9.3.9"
+  version: "9.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/lutzroeder/netron/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: d4c97669153b5904de5ebd637ee5d59f5f26e95cace9ec9d4c0acec20cd19ae0
+  sha256: e381abb6c0abe17d5ab95bd005b675383958e9d6aa5b5eb57431a328f0efc9b2
 
 build:
   noarch: python
